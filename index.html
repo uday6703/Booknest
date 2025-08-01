@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>BookNest – Online Library Shelf</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav aria-label="Book categories">
+    <h2>Categories</h2>
+    <ul>
+      <li>Fiction</li>
+      <li>Non-Fiction</li>
+      <li>Self-Help</li>
+      <li>Tech</li>
+      <li>History</li>
+    </ul>
+  </nav>
+
+  <main>
+    <header>
+      <h1>Welcome to BookNest</h1>
+      <p>Your current reads: "Atomic Habits", "Sapiens", "Clean Code"</p>
+    </header>
+
+    <section aria-label="Book Grid" class="books-grid">
+      <article class="book-card">
+        <div class="tooltip">"A must-read on habits!"</div>
+        <div class="cover" role="img" aria-label="Book cover of Atomic Habits">
+            <img style="border: none; padding-left: 20px;" class="cover" src="./images/AtomicHabits_1book-792x1024.png" alt="">
+        </div>
+        <div class="title">Atomic Habits</div>
+        <div class="author">James Clear</div>
+        <div class="stars">
+          <span>★ ★ ★ ★ ☆</span>
+        </div>
+        <div class="genre">Self-Help</div>
+      </article>
+
+      <article class="book-card">
+        <div class="tooltip">"Historical evolution of mankind."</div>
+        <div class="cover" role="img" aria-label="Book cover of Sapiens">
+            <img style="border: none;" class="cover" src="./images/sapians.jpeg" alt="">
+        </div>
+        <div class="title">Sapiens</div>
+        <div class="author">Yuval Noah Harari</div>
+        <div class="stars">
+          <span>★ ★ ★ ★ ★</span>
+        </div>
+        <div class="genre">History</div>
+      </article>
+
+      <article class="book-card">
+        <div class="tooltip">"Best practices for clean code."</div>
+        <div class="cover" role="img" aria-label="Book cover of Clean Code">
+            <img style="border: none; width: 200px;" class="cover" src="./images/cleancode.jpg" alt="">
+        </div>
+        <div class="title">Clean Code</div>
+        <div class="author">Robert C. Martin</div>
+        <div class="stars">
+          <span>★ ★ ★ ★ ☆</span>
+        </div>
+        <div class="genre">Tech</div>
+      </article>
+    </section>
+
+    <section class="recommended" aria-label="Recommended Reads">
+      <h2>Recommended Reads</h2>
+      <div class="scroll-row">
+        <article class="book-card">
+          <div class="cover" role="img" aria-label="Placeholder cover">
+            <img style="border: none; width: 150px;" class="cover" src="./images/deep-work.jpg" alt="">
+          </div>
+          <div class="title">Deep Work</div>
+          <div class="author">Cal Newport</div>
+          <div class="stars">
+            <span>★ ★ ★ ★ ☆</span>
+          </div>
+          <div class="genre">Productivity</div>
+        </article>
+
+        <article class="book-card">
+          <div class="cover" role="img" aria-label="Placeholder cover">
+            <img style="border: none; width: 150px;" class="cover" src="./images/1984_b00k.png" alt="">
+          </div>
+          <div class="title">1984</div>
+          <div class="author">George Orwell</div>
+          <div class="stars">
+            <span>★ ★ ★ ★ ★</span>
+          </div>
+          <div class="genre">Fiction</div>
+        </article>
+
+        <article class="book-card">
+          <div class="cover" role="img" aria-label="Placeholder cover">
+            <img style="border: none;" class="cover" src="./images/ikigai.jpg" alt="">
+          </div>
+          <div class="title">Ikigai</div>
+          <div class="author">Francesc Miralles</div>
+          <div class="stars">
+            <span>★ ★ ★ ☆ ☆</span>
+          </div>
+          <div class="genre">Self-Help</div>
+        </article>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
